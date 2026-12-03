@@ -4,7 +4,7 @@
   "payload": {
     "package": {
       "id": "SynoPkgPaperlessNgx",
-      "version": "3.5.0-0001",
+      "version": "3.5.1-0001",
       "displayName": "Paperless-ngx"
     },
     "aliases": [
@@ -66,7 +66,7 @@
     ],
     "entryPolicyDigest": "3e144a62fe61b2b6ce143b4b57380f9d7802e0c9e00f5e929038e3104aba1805",
     "registrySha256": "11f966d87114c9a954027a85b43154214771dabe912e6755cb4912ef713378d1",
-    "inventorySha256": "b4c60db6a15a525441e24bcb5fadb4740517876471437e06fc500996e83d68c2",
+    "inventorySha256": "30ac76a228c7ead2ffb993d420ea1797a8c38120be49661a19a8af8bb751d7f7",
     "authSha256": "fb6edc89dd8ca566b2b51d3ee4def8b5e21ef90a57bb2ea2676ce7e650b33fd6",
     "bindings": {
       "correspondents.create": {
@@ -3422,5 +3422,5 @@
       }
     }
   },
-  "sha256": "8eb074354c08037b8cb30a1ce0f9f575853fd81fb9a46e4f5ed77553beff5dbb"
+  "sha256": "e246a64d29b390c1c5dbb7a782834cc0937fa95a99d981fa105a2783f7857034"
 }

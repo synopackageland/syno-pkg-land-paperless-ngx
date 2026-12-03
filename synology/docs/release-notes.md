@@ -1,5 +1,20 @@
 # Release notes
 
+## 3.5.1-0001: install wizard shared-folder list and Paperless-ngx 3.5.1
+
+Rebuilt with CLI 0.54.17 and upstream Paperless-ngx 3.5.1 (official image
+pinned by multi-platform index digest). On DSM before 7.2.2 the install wizard
+uses a legacy shared-folder list; with CLI 0.53.16 its rows were blank, so no
+shared folder could be selected and the wizard could not finish. CLI 0.54.17
+shows the folder names, and explains an empty or failed list. DSM 7.2.2 and
+later use the native folder chooser and were not affected.
+
+Upstream 3.5.1 fixes AI chat streaming under ASGI, keeps the bulk-edit selection
+after queuing, and skips audit actors when the audit log is disabled. Routes and
+URLs are unchanged, so the 25 selected ctl operations and their coverage
+decisions are unchanged. PostgreSQL, Redis, SDK/App 0.53.25 and the DSM sign-in,
+storage and privilege policy are unchanged.
+
 ## 3.5.0-0001: Paperless-ngx 3.5.0
 
 Upgrades the official Paperless-ngx image from 3.4.0 to 3.5.0 (pinned by

@@ -1,21 +1,21 @@
 schema: 2
 package: SynoPkgPaperlessNgx
-version: 3.5.0
+version: 3.5.1
 build: 1
 displayname: Paperless-ngx
 description: Scan, organize and search your documents with automatic text recognition
 maintainer: Paperless-ngx
 metadata:
   changelog:
-    en: Update Paperless-ngx to 3.5.0 with manual workflow triggers, Markdown notes and background bulk edits
-    zh-TW: Paperless-ngx 更新至 3.5.0，新增手動觸發工作流程、Markdown 備註與背景批次編輯
-    zh-CN: Paperless-ngx 更新至 3.5.0，新增手动触发工作流、Markdown 备注与后台批量编辑
-    ja: Paperless-ngx を 3.5.0 に更新し、ワークフローの手動実行、Markdown メモ、バックグラウンド一括編集に対応
-    ko: Paperless-ngx 3.5.0으로 업데이트하여 워크플로 수동 실행, Markdown 메모, 백그라운드 일괄 편집 지원
-    de: Paperless-ngx auf 3.5.0 aktualisieren mit manuell auslösbaren Workflows, Markdown-Notizen und Massenbearbeitung im Hintergrund
-    fr: Mettre à jour Paperless-ngx vers 3.5.0 avec déclenchement manuel des workflows, notes Markdown et modifications groupées en arrière-plan
-    es: Actualizar Paperless-ngx a 3.5.0 con activación manual de flujos de trabajo, notas en Markdown y ediciones masivas en segundo plano
-    it: Aggiornare Paperless-ngx alla 3.5.0 con attivazione manuale dei flussi di lavoro, note in Markdown e modifiche di massa in background
+    en: Fix the empty shared-folder list in the install wizard on DSM 7.2.1 and update Paperless-ngx to 3.5.1
+    zh-TW: 修正 DSM 7.2.1 安裝精靈中共用資料夾清單空白的問題，並將 Paperless-ngx 更新至 3.5.1
+    zh-CN: 修复 DSM 7.2.1 安装向导中共享文件夹列表为空的问题，并将 Paperless-ngx 更新至 3.5.1
+    ja: DSM 7.2.1 のインストールウィザードで共有フォルダー一覧が空になる問題を修正し、Paperless-ngx を 3.5.1 に更新
+    ko: DSM 7.2.1 설치 마법사에서 공유 폴더 목록이 비어 있는 문제를 수정하고 Paperless-ngx를 3.5.1로 업데이트
+    de: Leere Liste der freigegebenen Ordner im Installationsassistenten unter DSM 7.2.1 beheben und Paperless-ngx auf 3.5.1 aktualisieren
+    fr: Corriger la liste vide des dossiers partagés dans l’assistant d’installation sous DSM 7.2.1 et mettre à jour Paperless-ngx vers 3.5.1
+    es: Corregir la lista vacía de carpetas compartidas en el asistente de instalación en DSM 7.2.1 y actualizar Paperless-ngx a 3.5.1
+    it: Correggere l’elenco vuoto delle cartelle condivise nella procedura guidata di installazione su DSM 7.2.1 e aggiornare Paperless-ngx alla 3.5.1
   maintainer_url: https://github.com/paperless-ngx/paperless-ngx
   distributor: Syno Package Land
   distributor_url: https://synopkgland.com/
