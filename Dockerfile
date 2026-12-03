@@ -30,7 +30,7 @@ RUN set -eux \
 # Purpose: Installs s6-overlay and rootfs
 # Comments:
 #  - Don't leave anything extra in here either
-FROM ghcr.io/astral-sh/uv:0.13.7-python3.14-trixie-slim@sha256:e80c05a310400cfc90af00b5b7271ef9ad24816e3265e1162af8a678e1aad099 AS s6-overlay-base
+FROM ghcr.io/astral-sh/uv:0.13.11-python3.14-trixie-slim@sha256:bbd33b87acae624ef5aae128fd0a2d595c0345750994d12b2eb34e43b408b1ab AS s6-overlay-base
 
 WORKDIR /usr/src/s6
 
