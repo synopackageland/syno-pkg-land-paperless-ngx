@@ -44,11 +44,33 @@
       "externalDenylist": true,
       "npmRegistry": "https://registry.npmjs.org/"
     },
-    "nasInstalls": "pending",
-    "liveChecks": "pending"
+    "nasInstalls": {
+      "device": "RS822+ test NAS, DSM 7.4.1-90080, Container Manager 24.0.2",
+      "legacyPath": {
+        "simulated": true,
+        "how": "test-only copy of this SPK with synopkgland_folder_modern=0 (DSM before 7.2.2 has not been tested on real hardware)",
+        "dropdown": "displayField/valueField name, 33 shared folders listed by name, 0 blank rows; selected folder valid",
+        "install": "Package Center manual install completed; package running",
+        "app": "dashboard loaded after DSM sign-in; one PDF uploaded, consumed and listed"
+      },
+      "nativePath": {
+        "artifact": "SynoPkgPaperlessNgx-3.5.1-0001-x86_64.spk (sha256 above), installed after uninstall with data kept",
+        "folderChooser": "native chooser listed shares; selected /SynoPkgPaperlessNgx",
+        "install": "Package Center manual install completed; package running",
+        "app": "dashboard loaded; document from the legacy run retained; second PDF uploaded, consumed and listed"
+      },
+      "cleanup": "test documents deleted and trash emptied; official build left installed"
+    },
+    "liveChecks": "device install and app smoke on both wizard paths; e2e suite not run"
   },
   "approvalRetention": {
     "status": "unknown",
     "reason": "The CLI cannot match a valid baseline SPK and executor inventory for this package"
-  }
+  },
+  "knownIssues": [
+    "Install wizard reports reused data when only an empty @appdata directory remains after uninstall with data deletion",
+    "Uninstall with data deletion keeps the Compose volumes; a database volume left half-initialized by an earlier install keeps the App from starting",
+    "Package Center shows the SDK project-recovery hint after every successful install",
+    "Opening the App right after install can show a DSM not-found page until the ingress route is ready"
+  ]
 }
