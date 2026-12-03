@@ -1,4 +1,37 @@
-# Validation record: 3.4.0-0013
+# Validation record: 3.5.1-0001
+
+Rebuilt with CLI 0.54.17 on upstream Paperless-ngx 3.5.1. Package tests
+(bootstrap, contracts, native ctl), render and ctl generate checks, check, build,
+inspect and privacy scans of `synology/` and the decoded SPK passed. Details and
+the artifact digest are in [wizard-share-rebuild.json](../wizard-share-rebuild.json).
+
+Device acceptance ran on an RS822+ test NAS with DSM 7.4.1 and Container Manager:
+
+- Legacy wizard (simulated DSM before 7.2.2): a test-only copy of this SPK forced
+  the legacy shared-folder list. It listed all 33 shared folders by name, the
+  selected folder validated, the install finished and the package started. There
+  is no DSM 7.2.1 test device; this path was not run on 7.2.1 itself.
+- Native wizard: after uninstalling with data kept, the released SPK installed
+  through the native folder chooser and started.
+- On both installs the App opened from the DSM menu, DSM sign-in reached the
+  dashboard, and an uploaded PDF was consumed and listed. The document from the
+  first install was still present after the reinstall. Test documents were
+  deleted afterwards.
+
+Found during acceptance, not changed by this rebuild:
+
+- Uninstalling with "delete App data" keeps the Compose volumes. A PostgreSQL
+  volume left without its database by an earlier install made the App fail at
+  migrations until the volumes were removed by hand.
+- After that uninstall DSM keeps an empty `@appdata` directory, so the wizard
+  still says earlier data will be reused.
+- Package Center shows the SDK project-recovery hint after every install.
+- The first open right after install can show the DSM not-found page until the
+  ingress route is ready; opening again works.
+
+The browser e2e suite was not run.
+
+# Validation record: 3.4.0-0013 (historical)
 
 Rebuilt with CLI 0.53.16. The ingress, gateway and Portal nginx reload is now
 declared only for package start and stop: INFO keeps

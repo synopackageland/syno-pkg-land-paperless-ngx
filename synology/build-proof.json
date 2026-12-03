@@ -1,11 +1,11 @@
 {
   "upstream": {
-    "tag": "v3.5.0",
-    "commit": "bfd0d7fe3671cb8ffa28fb5ea69f6aef817dca5a",
+    "tag": "v3.5.1",
+    "commit": "35b0439195bbdb87a6d519152e6782abe0720c3b",
     "source": "https://github.com/paperless-ngx/paperless-ngx"
   },
-  "spk": "SynoPkgPaperlessNgx-3.5.0-0001-x86_64.spk",
-  "spk_sha256": "7949b92c3bbd47a5956f901060118344d30342b3e6774335c077c50a8dc4c489",
+  "spk": "SynoPkgPaperlessNgx-3.5.1-0001-x86_64.spk",
+  "spk_sha256": "ea11e83d0215e23f53ecdd2842f70bafa88b4b7ce4885c7a7377a3984a4feae9",
   "images": [
     {
       "source": "docker.io/library/postgres:18.4-bookworm@sha256:882236b897e39051d2368c5ccc6cda944904723506b2dfc97f2a8f5bc9afa382",
@@ -20,14 +20,14 @@
       "config_digest": "sha256:5d79a9ce29f8b3fe50fd5c07ee1bf654b5cec557b895835825bf6825d525e4f2"
     },
     {
-      "source": "docker.io/paperlessngx/paperless-ngx:3.5.0@sha256:8c1e2c4e0abb50576c7a09f062ed581e2d955e298a302e1e196a35338639005e",
-      "reference": "docker.io/paperlessngx/paperless-ngx@sha256:ff26c0dcc2340d5021502be51ee92e97da2e2f6bbcd9c4a3b298b254a3d17d0f",
+      "source": "docker.io/paperlessngx/paperless-ngx:3.5.1@sha256:8508853b8a0f8394074260957d0be186c8c64f346973b24a7583de4580f306b9",
+      "reference": "docker.io/paperlessngx/paperless-ngx@sha256:f477d12a1ff8740d9a32bccc50814cd7740bf00d5e2694c294ae0334bb956539",
       "architecture": "amd64",
-      "config_digest": "sha256:cfcdce2fcc9b47a4b8138ce6505b7ac33d524d54af02c3157187c7f531fb113c"
+      "config_digest": "sha256:e48f5c431ce562ed9cdc2c4008cd4d483d9fc4bfd9449c89097dc06dae06878d"
     }
   ],
   "toolchain": {
-    "cli": "0.53.16",
+    "cli": "0.54.17",
     "templates": "0.41.3",
     "sdk": "0.53.25",
     "app": "0.53.25",

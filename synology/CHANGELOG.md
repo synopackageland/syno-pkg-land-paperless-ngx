@@ -1,5 +1,30 @@
 # Changelog
 
+## 3.5.1-0001
+
+- en: Fix the empty shared-folder list in the install wizard on DSM 7.2.1 and update Paperless-ngx to 3.5.1
+- zh-TW: 修正 DSM 7.2.1 安裝精靈中共用資料夾清單空白的問題，並將 Paperless-ngx 更新至 3.5.1
+- zh-CN: 修复 DSM 7.2.1 安装向导中共享文件夹列表为空的问题，并将 Paperless-ngx 更新至 3.5.1
+- ja: DSM 7.2.1 のインストールウィザードで共有フォルダー一覧が空になる問題を修正し、Paperless-ngx を 3.5.1 に更新
+- ko: DSM 7.2.1 설치 마법사에서 공유 폴더 목록이 비어 있는 문제를 수정하고 Paperless-ngx를 3.5.1로 업데이트
+- de: Leere Liste der freigegebenen Ordner im Installationsassistenten unter DSM 7.2.1 beheben und Paperless-ngx auf 3.5.1 aktualisieren
+- fr: Corriger la liste vide des dossiers partagés dans l’assistant d’installation sous DSM 7.2.1 et mettre à jour Paperless-ngx vers 3.5.1
+- es: Corregir la lista vacía de carpetas compartidas en el asistente de instalación en DSM 7.2.1 y actualizar Paperless-ngx a 3.5.1
+- it: Correggere l’elenco vuoto delle cartelle condivise nella procedura guidata di installazione su DSM 7.2.1 e aggiornare Paperless-ngx alla 3.5.1
+
+Rebuilt with CLI 0.54.17 and upstream Paperless-ngx 3.5.1 (official image
+pinned by multi-platform index digest). On DSM before 7.2.2 the install wizard
+uses a legacy shared-folder list; with CLI 0.53.16 its rows were blank, so no
+shared folder could be selected and the wizard could not finish. CLI 0.54.17
+shows the folder names, and explains an empty or failed list. DSM 7.2.2 and
+later use the native folder chooser and were not affected.
+
+Upstream 3.5.1 fixes AI chat streaming under ASGI, keeps the bulk-edit selection
+after queuing, and skips audit actors when the audit log is disabled. Routes and
+URLs are unchanged, so the 25 selected ctl operations and their coverage
+decisions are unchanged. PostgreSQL, Redis, SDK/App 0.53.25 and the DSM sign-in,
+storage and privilege policy are unchanged.
+
 ## 3.5.0-0001
 
 - en: Update Paperless-ngx to 3.5.0 with manual workflow triggers, Markdown notes and background bulk edits

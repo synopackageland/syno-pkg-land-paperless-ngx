@@ -1,7 +1,7 @@
 {
   "upstream": {
-    "version": "3.5.0",
-    "commit": "bfd0d7fe3671cb8ffa28fb5ea69f6aef817dca5a"
+    "version": "3.5.1",
+    "commit": "35b0439195bbdb87a6d519152e6782abe0720c3b"
   },
   "surfaces": [
     {
