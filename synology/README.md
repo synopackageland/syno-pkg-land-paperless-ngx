@@ -1,5 +1,13 @@
 # Paperless-ngx for DSM
 
+## 3.5.1-0002: shared-folder list in the installation and upgrade wizards
+
+Rebuilt with CLI 0.54.20 for Paperless-ngx 3.5.1. On DSM before 7.2.2,
+Package Center could skip loading the legacy shared-folder list when another
+wizard step followed the folder picker. The picker now uses the activation
+hook that Package Center runs and distinguishes loading and failed requests
+from a successfully loaded empty list.
+
 ## 3.5.1-0001: install wizard shared-folder list and Paperless-ngx 3.5.1
 
 Rebuilt with CLI 0.54.17 and upstream Paperless-ngx 3.5.1 (official image
@@ -152,7 +160,7 @@ unchanged. Physical mobile clients are unverified.
 
 ## Build and tests
 
-Published pins are CLI 0.52.16, templates 0.41.3 and SDK/App 0.53.25.
+Published pins are CLI 0.54.20, templates 0.41.3 and SDK/App 0.53.25.
 The upstream Angular UI is retained; UI 0.23.6 is recorded in `toolchain.json`
 without adding an unused Vue bundle. See `package-lock.json`.
 
@@ -165,7 +173,7 @@ node scripts/render.mjs --check
 npx --no synopkgland ctl generate --check
 npx --no synopkgland check --json
 npx --no synopkgland build --arch x86_64 --json
-npx --no synopkgland inspect dist/SynoPkgPaperlessNgx-3.5.1-0001-x86_64.spk --json
+npx --no synopkgland inspect dist/SynoPkgPaperlessNgx-3.5.1-0002-x86_64.spk --json
 ```
 
 Release builds use published dependencies and reject source overrides. Run
@@ -189,4 +197,4 @@ are not proof of writable storage, OCR, SSO, lifecycle or cleanup.
 
 The DSM package uses the official project artwork, preserved unchanged and only resized/rasterized to the required icon sizes. See [assets/icon-source.json](assets/icon-source.json) for the source revision and original SHA-256, and [NOTICE](NOTICE) for attribution and the applicable image license. The package ID remains `SynoPkgPaperlessNgx` for upgrade continuity.
 
-Current release checks and acceptance boundaries: [shared-folder release](shared-folder-release.json).
+See the [current release validation](docs/validation.md) and the [shared-folder release history](shared-folder-release.json).

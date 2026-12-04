@@ -1,5 +1,13 @@
 # Release notes
 
+## 3.5.1-0002: shared-folder list in the installation and upgrade wizards
+
+Rebuilt with CLI 0.54.20 for Paperless-ngx 3.5.1. On DSM before 7.2.2,
+Package Center could skip loading the legacy shared-folder list when another
+wizard step followed the folder picker. The picker now uses the activation
+hook that Package Center runs and distinguishes loading and failed requests
+from a successfully loaded empty list.
+
 ## 3.5.1-0001: install wizard shared-folder list and Paperless-ngx 3.5.1
 
 Rebuilt with CLI 0.54.17 and upstream Paperless-ngx 3.5.1 (official image

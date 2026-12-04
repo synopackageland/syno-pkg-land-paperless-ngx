@@ -1,0 +1,105 @@
+{
+  "package": "SynoPkgPaperlessNgx",
+  "previousVersion": "3.5.1-0001",
+  "version": "3.5.1-0002",
+  "upstream": "3.5.1",
+  "cli": "0.54.20",
+  "sdk": "0.53.25",
+  "templates": "0.44.2",
+  "goToolchain": "go1.26.10",
+  "architectures": [
+    "x86_64"
+  ],
+  "artifacts": [
+    {
+      "name": "SynoPkgPaperlessNgx-3.5.1-0002-x86_64.spk",
+      "sha256": "e2eb6f554580444ac018bfa34389732df4f2b4a4e556342fe6351c56f6abf9d3",
+      "size": 43430912,
+      "signed": false
+    }
+  ],
+  "fix": "Load the legacy shared-folder list with activate_v2 in the installation and upgrade wizards on DSM before 7.2.2",
+  "validation": {
+    "check": {
+      "passed": true,
+      "warnings": [
+        {
+          "code": "CTL_DESCRIPTION_QUALITY",
+          "operation": "documents.list",
+          "summaryWords": 3,
+          "minimumWords": 5
+        },
+        {
+          "code": "CTL_DESCRIPTION_QUALITY",
+          "operation": "tasks.list",
+          "summaryWords": 3,
+          "minimumWords": 5
+        }
+      ]
+    },
+    "build": "passed",
+    "inspect": {
+      "passed": true,
+      "findings": [],
+      "dsmOk": true
+    },
+    "wizard": {
+      "scope": [
+        "WIZARD_UIFILES/install_uifile*",
+        "WIZARD_UIFILES/upgrade_uifile*"
+      ],
+      "locales": [
+        "en",
+        "zh-TW",
+        "zh-CN",
+        "ja",
+        "ko",
+        "de",
+        "fr",
+        "es",
+        "it"
+      ],
+      "sharedFolderKey": "consume",
+      "legacyActivationHook": "activate_v2",
+      "installHasFollowingPortStep": true,
+      "install": {
+        "staticLegacySteps": 9,
+        "dynamicLegacySteps": 18
+      },
+      "upgrade": {
+        "staticLegacySteps": 9,
+        "dynamicLegacySteps": 9
+      },
+      "distinctLoadingEmptyAndFailureMessages": true
+    },
+    "provenance": {
+      "upstreamRevisionVerified": true,
+      "composeImageDigestsMatchPreviousRelease": true
+    },
+    "publicScan": {
+      "status": "passed",
+      "scope": [
+        "synology/",
+        "SPK and decoded package.tgz members",
+        "compressed assets",
+        "decoded OCI image proof metadata"
+      ],
+      "externalDenylist": true,
+      "findings": []
+    },
+    "releaseNotes": {
+      "catalogAndChangelogMatch": true,
+      "locales": 9
+    },
+    "device": "not run",
+    "generatedMetadata": {
+      "manifestRenderCheck": "passed",
+      "ctlGenerateCheck": "passed",
+      "payloadMatchesGeneratedMetadata": true
+    }
+  },
+  "approvalRetention": {
+    "status": "unknown",
+    "reason": "Cannot determine whether approval can be retained: a valid, matching baseline SPK and executor inventory are required."
+  }
+}
