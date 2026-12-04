@@ -1,4 +1,12 @@
-# Validation record: 3.5.1-0001
+# Validation record: 3.5.1-0002
+
+Built and inspected the x86_64 package with CLI 0.54.20. The legacy
+shared-folder picker uses `activate_v2` in the static wizard files and the
+dynamic installation and upgrade variants for all nine locales. The
+[validation record](../wizard-activation-rebuild.json) includes the SPK
+checksum, scan scope and check warnings. This release was verified offline.
+
+# Validation record: 3.5.1-0001 (historical)
 
 Rebuilt with CLI 0.54.17 on upstream Paperless-ngx 3.5.1. Package tests
 (bootstrap, contracts, native ctl), render and ctl generate checks, check, build,

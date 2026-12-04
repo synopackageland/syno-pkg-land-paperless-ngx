@@ -4,8 +4,8 @@
     "commit": "35b0439195bbdb87a6d519152e6782abe0720c3b",
     "source": "https://github.com/paperless-ngx/paperless-ngx"
   },
-  "spk": "SynoPkgPaperlessNgx-3.5.1-0001-x86_64.spk",
-  "spk_sha256": "ea11e83d0215e23f53ecdd2842f70bafa88b4b7ce4885c7a7377a3984a4feae9",
+  "spk": "SynoPkgPaperlessNgx-3.5.1-0002-x86_64.spk",
+  "spk_sha256": "e2eb6f554580444ac018bfa34389732df4f2b4a4e556342fe6351c56f6abf9d3",
   "images": [
     {
       "source": "docker.io/library/postgres:18.4-bookworm@sha256:882236b897e39051d2368c5ccc6cda944904723506b2dfc97f2a8f5bc9afa382",
@@ -27,7 +27,7 @@
     }
   ],
   "toolchain": {
-    "cli": "0.54.17",
+    "cli": "0.54.20",
     "templates": "0.41.3",
     "sdk": "0.53.25",
     "app": "0.53.25",

@@ -1,5 +1,23 @@
 # Changelog
 
+## 3.5.1-0002
+
+- en: Fix the shared-folder list failing to load in the installation and upgrade wizards on DSM versions earlier than 7.2.2
+- zh-TW: 修正 DSM 7.2.2 之前版本的安裝與升級精靈無法載入共用資料夾清單的問題
+- zh-CN: 修复 DSM 7.2.2 之前版本的安装和升级向导无法加载共享文件夹列表的问题
+- ja: DSM 7.2.2 より前のバージョンで、インストールおよびアップグレードウィザードに共有フォルダー一覧が読み込まれない問題を修正
+- ko: DSM 7.2.2 이전 버전의 설치 및 업그레이드 마법사에서 공유 폴더 목록을 불러오지 못하는 문제 수정
+- de: Fehler behoben, durch den die Liste der freigegebenen Ordner im Installations- und Upgrade-Assistenten unter DSM-Versionen vor 7.2.2 nicht geladen wurde
+- fr: Corrige le chargement de la liste des dossiers partagés dans les assistants d’installation et de mise à niveau sur les versions de DSM antérieures à 7.2.2
+- es: Corrige un fallo al cargar la lista de carpetas compartidas en los asistentes de instalación y actualización en versiones de DSM anteriores a la 7.2.2
+- it: Corregge il mancato caricamento dell’elenco delle cartelle condivise nelle procedure guidate di installazione e aggiornamento nelle versioni di DSM precedenti alla 7.2.2
+
+Rebuilt with CLI 0.54.20 for Paperless-ngx 3.5.1. On DSM before 7.2.2,
+Package Center could skip loading the legacy shared-folder list when another
+wizard step followed the folder picker. The picker now uses the activation
+hook that Package Center runs and distinguishes loading and failed requests
+from a successfully loaded empty list.
+
 ## 3.5.1-0001
 
 - en: Fix the empty shared-folder list in the install wizard on DSM 7.2.1 and update Paperless-ngx to 3.5.1
